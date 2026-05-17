@@ -1,0 +1,48 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/warm_cream">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="My Home Profile" android:textColor="@color/coconut_green_dark" android:textSize="26sp" android:textStyle="bold" />
+
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" app:cardCornerRadius="8dp" app:cardBackgroundColor="@color/white">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="14dp">
+                <ImageView android:id="@+id/roomImage" android:layout_width="match_parent" android:layout_height="150dp" android:background="@drawable/bg_photo" android:scaleType="centerCrop" android:src="@drawable/ic_profile" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/pickRoomButton" android:layout_width="match_parent" android:layout_height="54dp" android:layout_marginTop="8dp" android:text="Upload room photos" app:backgroundTint="@color/coconut_green" />
+                <ImageView android:id="@+id/bathroomImage" android:layout_width="match_parent" android:layout_height="150dp" android:layout_marginTop="10dp" android:background="@drawable/bg_photo" android:scaleType="centerCrop" android:src="@drawable/ic_profile" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/pickBathroomButton" android:layout_width="match_parent" android:layout_height="54dp" android:layout_marginTop="8dp" android:text="Upload toilet/bathroom photos" app:backgroundTint="@color/coconut_green" />
+                <ImageView android:id="@+id/farmImage" android:layout_width="match_parent" android:layout_height="150dp" android:layout_marginTop="10dp" android:background="@drawable/bg_photo" android:scaleType="centerCrop" android:src="@drawable/ic_guide" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/pickFarmButton" android:layout_width="match_parent" android:layout_height="54dp" android:layout_marginTop="8dp" android:text="Upload farm/surrounding photos" app:backgroundTint="@color/coconut_green" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.textfield.TextInputLayout style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:hint="Homestay name">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/nameInput" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:hint="Village / Location">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/locationInput" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:hint="Daily room rate">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/rateInput" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="numberDecimal" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:hint="Facilities">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/facilitiesInput" android:layout_width="match_parent" android:layout_height="wrap_content" android:minLines="3" android:gravity="top" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="Verification Checklist" android:textColor="@color/clay_brown" android:textSize="18sp" android:textStyle="bold" />
+        <CheckBox android:id="@+id/cleanRoomsCheck" android:layout_width="match_parent" android:layout_height="48dp" android:text="Clean Rooms" />
+        <CheckBox android:id="@+id/hygienicFoodCheck" android:layout_width="match_parent" android:layout_height="48dp" android:text="Hygienic Food" />
+        <CheckBox android:id="@+id/safeWaterCheck" android:layout_width="match_parent" android:layout_height="48dp" android:text="Safe Drinking Water" />
+        <CheckBox android:id="@+id/parkingCheck" android:layout_width="match_parent" android:layout_height="48dp" android:text="Parking Available" />
+        <CheckBox android:id="@+id/familyCheck" android:layout_width="match_parent" android:layout_height="48dp" android:text="Family Friendly" />
+
+        <com.google.android.material.button.MaterialButton android:id="@+id/saveProfileButton" android:layout_width="match_parent" android:layout_height="62dp" android:layout_marginTop="12dp" android:text="Save Home Profile" android:textSize="17sp" app:backgroundTint="@color/sunset_orange" />
+    </LinearLayout>
+</ScrollView>

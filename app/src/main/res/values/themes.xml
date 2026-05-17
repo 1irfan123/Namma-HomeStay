@@ -1,0 +1,12 @@
+<resources>
+    <style name="Theme.NammaHomeStay" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/coconut_green</item>
+        <item name="colorPrimaryVariant">@color/coconut_green_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/sunset_orange</item>
+        <item name="colorOnSecondary">@color/ink_soft</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">@color/warm_cream</item>
+    </style>
+</resources>

@@ -1,0 +1,42 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/warm_cream">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Daily Menu" android:textColor="@color/coconut_green_dark" android:textSize="26sp" android:textStyle="bold" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Update today's food in under a minute." android:textColor="@color/clay_brown" />
+
+        <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp">
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                <com.google.android.material.chip.Chip android:id="@+id/chipAkki" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Akki Rotti" />
+                <com.google.android.material.chip.Chip android:id="@+id/chipBamboo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Bamboo Shoot Curry" />
+                <com.google.android.material.chip.Chip android:id="@+id/chipNeer" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Neer Dosa" />
+                <com.google.android.material.chip.Chip android:id="@+id/chipFish" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Fish Curry" />
+            </LinearLayout>
+        </HorizontalScrollView>
+
+        <com.google.android.material.textfield.TextInputLayout style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:hint="Breakfast">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/breakfastInput" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:hint="Lunch">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/lunchInput" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:hint="Dinner">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/dinnerInput" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:hint="Today's Special Dish">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/specialInput" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:hint="Price">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/priceInput" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="numberDecimal" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.button.MaterialButton android:id="@+id/voiceButton" android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginTop="12dp" android:text="Speak Today's Special" app:backgroundTint="@color/coconut_green" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/aiButton" android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginTop="8dp" android:text="Generate Menu Description" app:backgroundTint="@color/sunset_orange" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/translateButton" android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginTop="8dp" android:text="Kannada / English Help" app:backgroundTint="@color/clay_brown" />
+        <TextView android:id="@+id/descriptionText" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:background="@drawable/bg_card" android:padding="12dp" android:textColor="@color/ink_soft" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/saveMenuButton" android:layout_width="match_parent" android:layout_height="62dp" android:layout_marginTop="12dp" android:text="Save Menu" android:textSize="17sp" app:backgroundTint="@color/coconut_green" />
+    </LinearLayout>
+</ScrollView>

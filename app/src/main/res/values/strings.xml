@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Namma-HomeStay</string>
+    <string name="profile">My Home Profile</string>
+    <string name="daily_menu">Daily Menu</string>
+    <string name="inquiries">Inquiry Box</string>
+    <string name="local_guide">Local Guide</string>
+</resources>
